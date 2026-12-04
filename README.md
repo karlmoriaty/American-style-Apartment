@@ -74,13 +74,19 @@ Open the printed `localhost` URL in a desktop Chromium browser with WebGPU enabl
 | Central Perk | `perk` | `build_scripts/Central_Perk/` |
 
 <p align="center">
-  <img src="assets/scene-monica.jpg" alt="Monica's apartment 20" width="47%" />
-  &nbsp;
-  <img src="assets/scene-joey.jpg" alt="Chandler and Joey's apartment 19" width="47%" />
+  <img src="assets/scene-monica.jpg" alt="Monica's apartment 20" width="620" />
 </p>
 
 <p align="center">
-  <sub>Left — Monica's apartment <code>20</code> &nbsp;·&nbsp; Right — Chandler &amp; Joey's apartment <code>19</code></sub>
+  <sub>Monica's apartment <code>20</code></sub>
+</p>
+
+<p align="center">
+  <img src="assets/scene-joey.jpg" alt="Chandler and Joey's apartment 19" width="620" />
+</p>
+
+<p align="center">
+  <sub>Chandler &amp; Joey's apartment <code>19</code></sub>
 </p>
 
 The Blender sources are the authority. The TypeScript side matches their geometry, layout, material patterns and light energies technically, and matches the *render* where the pipelines genuinely diverge. The two standing deviations — the shared night sky and the practical-light budget — are user-approved and recorded in `src/scenes/joey/contract.ts`.
