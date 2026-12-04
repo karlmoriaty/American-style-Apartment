@@ -1,5 +1,7 @@
 # Audio
 
+> **American-style-Apartment** · © karlmoriaty · [Repository](https://github.com/karlmoriaty/American-style-Apartment) · [Profile](https://github.com/karlmoriaty)
+
 One 48-second loop of theme music, generated. There is no audio file in the
 project and none is fetched: every note, drum, bend and effect is oscillators,
 filters and seeded noise scheduled onto the Web Audio graph at runtime. The

@@ -1,5 +1,7 @@
 # UI
 
+> **American-style-Apartment** · © karlmoriaty · [Repository](https://github.com/karlmoriaty/American-style-Apartment) · [Profile](https://github.com/karlmoriaty)
+
 Two modules — `src/ui/ui.ts` holds the four veils (intro landing, pause,
 loading, unsupported-browser/fatal) and `src/ui/sound.ts` the pause veil's
 sound row. Design rules are strict: **no explanation or description text, no

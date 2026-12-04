@@ -1,5 +1,7 @@
 # Player
 
+> **American-style-Apartment** · © karlmoriaty · [Repository](https://github.com/karlmoriaty/American-style-Apartment) · [Profile](https://github.com/karlmoriaty)
+
 The player is just the camera: no mesh, no sprint, no jump. Pointer lock +
 WASD relative to where the camera looks, with authored collision and seating
 choreography.

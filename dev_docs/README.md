@@ -1,7 +1,6 @@
 # Developer Docs
 
-Project: **American-style-Apartment** (short name: **Apartment**).
-Author: [karlmoriaty](https://github.com/karlmoriaty).
+> **American-style-Apartment** (short name **Apartment**) · © karlmoriaty · [Repository](https://github.com/karlmoriaty/American-style-Apartment) · [Profile](https://github.com/karlmoriaty)
 
 Three.js WebGPU + TSL port of three procedural Blender sets from *Friends* —
 Monica's apartment (20), Chandler and Joey's apartment (19), and Central Perk —

@@ -1,5 +1,7 @@
 # Rendering
 
+> **American-style-Apartment** · © karlmoriaty · [Repository](https://github.com/karlmoriaty/American-style-Apartment) · [Profile](https://github.com/karlmoriaty)
+
 WebGPU only, TSL/NodeMaterial-driven, no WebGL fallback. The image is built to
 match Blender Cycles renders of the ground-truth scenes to the naked eye.
 

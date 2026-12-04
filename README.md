@@ -129,7 +129,9 @@ The Blender sources are the authority. The TypeScript side matches their geometr
 
 <div align="center">
 
-<p><strong>Author</strong> &nbsp;<a href="https://github.com/karlmoriaty">karlmoriaty</a></p>
+<p><strong>Author &amp; copyright holder</strong> &nbsp;<a href="https://github.com/karlmoriaty">karlmoriaty</a></p>
+
+<p><sub>© karlmoriaty &nbsp;·&nbsp; <a href="https://github.com/karlmoriaty/American-style-Apartment">Repository</a> &nbsp;·&nbsp; <a href="https://github.com/karlmoriaty">Profile</a></sub></p>
 
 <p><sub>Built with Three.js, WebGPU and TSL.</sub></p>
 

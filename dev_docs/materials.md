@@ -1,5 +1,7 @@
 # Materials
 
+> **American-style-Apartment** · © karlmoriaty · [Repository](https://github.com/karlmoriaty/American-style-Apartment) · [Profile](https://github.com/karlmoriaty)
+
 Fully procedural: no image textures except the handful of supplied poster/
 painting files in `public/`. Every Blender material is ported **node graph by
 node graph** into TSL `MeshPhysicalNodeMaterial`.

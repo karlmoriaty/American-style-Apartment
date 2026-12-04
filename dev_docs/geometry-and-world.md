@@ -1,5 +1,7 @@
 # Geometry & the World registry
 
+> **American-style-Apartment** · © karlmoriaty · [Repository](https://github.com/karlmoriaty/American-style-Apartment) · [Profile](https://github.com/karlmoriaty)
+
 ## MeshData (`src/lib/mesh.ts`)
 
 The Blender builds work on polygon meshes (quads + n-gons) triangulated only

@@ -1,5 +1,7 @@
 # Architecture
 
+> **American-style-Apartment** · © karlmoriaty · [Repository](https://github.com/karlmoriaty/American-style-Apartment) · [Profile](https://github.com/karlmoriaty)
+
 ## One runtime, three scenes
 
 `src/main.ts` owns everything scene-agnostic: the WebGPU renderer, the post

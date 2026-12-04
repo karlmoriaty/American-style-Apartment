@@ -1,5 +1,7 @@
 # Scenes
 
+> **American-style-Apartment** · © karlmoriaty · [Repository](https://github.com/karlmoriaty/American-style-Apartment) · [Profile](https://github.com/karlmoriaty)
+
 Each scene is a directory under `src/scenes/` exporting an
 `ApartmentDefinition` from its `index.ts`. Scene modules own their layout
 constants, geometry, materials, interactions and colliders; they share only
