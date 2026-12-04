@@ -16,6 +16,7 @@ and generated entirely at runtime.
   <a href="https://www.typescriptlang.org/"><img src="https://img.shields.io/badge/TypeScript-strict-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript strict" /></a>
   <a href="https://vite.dev/"><img src="https://img.shields.io/badge/Vite-8-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite 8" /></a>
   <a href="https://nodejs.org/"><img src="https://img.shields.io/badge/Node-22%2B-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node 22+" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-4B5563?style=flat-square" alt="MIT License" /></a>
 </p>
 
 <img src="assets/scene-living.jpg" alt="Monica's living room, rendered in real time with Three.js WebGPU" width="880" />
@@ -124,6 +125,10 @@ The Blender sources are the authority. The TypeScript side matches their geometr
 
 - A desktop Chromium-based browser with WebGPU support
 - Node.js 22 or newer, and npm
+
+## License
+
+[MIT](LICENSE) © karlmoriaty
 
 ---
 
