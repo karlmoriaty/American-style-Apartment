@@ -1,0 +1,5 @@
+# The Blender build scripts under build_scripts/ are authoring-time ground
+# truth: they are never executed, bundled or shipped by this project. They are
+# kept in the repository as the parity reference for the TypeScript port, but
+# they should not count towards GitHub's language breakdown.
+build_scripts/** linguist-vendored
