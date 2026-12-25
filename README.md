@@ -7,7 +7,7 @@
 <p>
 A procedural Three.js WebGPU recreation of Monica's apartment 20,<br />
 Chandler &amp; Joey's apartment 19, and Central Perk — walkable in first person,<br />
-and generated entirely at runtime.
+and generated entirely at runtime.created by [GloamingLegend](https://github.com/karlmoriaty/GloamingLegend).
 </p>
 
 <p>
